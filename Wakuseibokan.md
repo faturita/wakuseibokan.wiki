@@ -30,3 +30,4 @@ http://www.lighthouse3d.com/opengl/glut/index.php?9
 http://zavie.free.fr/opengl/index.html.en#water
 http://www.flightgear.org/Docs/Scenery/Sky/Sky.html
 http://www.lighthouse3d.com/opengl/glut/index.php?9
+Fonts https://learnopengl.com/In-Practice/Text-Rendering
