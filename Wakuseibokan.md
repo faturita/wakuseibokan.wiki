@@ -22,6 +22,8 @@ JSBSim
 http://jsbsim.sourceforge.net/
 http://history.nasa.gov/SP-367/chapt9.htm#9.1
 
+https://fluidenginedevelopment.org/
+
 OpenGL Tips
 http://codeflow.org/entries/2010/nov/07/opengl-4-tessellation/
 http://homepage.ntlworld.com/martingbell/projects/
