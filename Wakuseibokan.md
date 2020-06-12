@@ -14,6 +14,7 @@ Check this out, improvements made to ODE: http://link.springer.com/chapter/10.10
 
 Aircraft models:
 http://www.aerojockey.com/files/meng.pdf
+http://ctms.engin.umich.edu/CTMS/index.php?example=AircraftPitch&section=ControlPID
 
 3D Models
 http://www.hongkiat.com/blog/60-excellent-free-3d-model-websites/
