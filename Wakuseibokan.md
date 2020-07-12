@@ -40,3 +40,4 @@ https://www.glprogramming.com/red/chapter05.html
 https://www.opengl.org/archives/resources/features/KilgardTechniques/oglpitfall/
 
 Missiles: http://openrocket.info/documentation.html
+https://github.com/doyubkim/fluid-engine-dev/blob/main/INSTALL.md
