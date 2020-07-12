@@ -41,3 +41,4 @@ https://www.opengl.org/archives/resources/features/KilgardTechniques/oglpitfall/
 
 Missiles: http://openrocket.info/documentation.html
 https://github.com/doyubkim/fluid-engine-dev/blob/main/INSTALL.md
+https://stackoverflow.com/questions/12328896/thrift-is-it-possible-to-do-only-serialization-with-c-thrift-library
